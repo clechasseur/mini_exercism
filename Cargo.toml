@@ -36,22 +36,22 @@ check-cfg = [
 ]
 
 [features]
-cli = []
+cli = ["dep:mockall_double"]
 cookies = ["reqwest/cookies"]
 
 [dependencies]
-anyhow = "1.0.104"
-bytes = "1.12.1"
+anyhow = "1.0.105"
+bytes = "1.12.2"
 derive_builder = "0.20.2"
 futures = "0.3.34"
-mockall_double = "0.3.1"
+mockall_double = { version = "0.3.1", optional = true }
 paste = "1.0.15"
 reessaie = "5.0.0"
 reqwest = { version = "0.13.5", features = ["json", "query", "stream"] }
 reqwest-middleware = { version = "0.5.2", features = ["json", "query"] }
 reqwest-retry = "0.9.1"
-serde = { version = "1.0.229", features = ["derive"] }
-serde_json = "1.0.151"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
 strum = { version = "0.28.0", features = ["derive"] }
 thiserror = "2.0.21"
 tracing = "0.1.44"
@@ -59,9 +59,9 @@ tracing = "0.1.44"
 [dev-dependencies]
 assert_matches = "1.5.0"
 mockall = "0.15.0"
-rstest = "0.28.0"
+rstest = "0.29.1"
 serial_test = { version = "4.0.1", features = ["file_locks"] }
 test-log = { version = "0.2.21", default-features = false, features = ["trace"] }
-tokio = { version = "1.53.1", features = ["rt", "rt-multi-thread", "macros", "test-util"] }
+tokio = { version = "1.54.2", features = ["rt", "rt-multi-thread", "macros", "test-util"] }
 wiremock = "0.6.5"
 wiremock_logical_matchers = "0.6.2"
