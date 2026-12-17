@@ -260,7 +260,7 @@
 #![cfg_attr(mini_exercism_docsrs, feature(doc_cfg))]
 #![cfg_attr(coverage_nightly, feature(coverage_attribute))]
 
-// Re-export `reqwest`, `reqwest-middleware` and `reqwest-retry` in a `http` module
+// Re-export `reqwest`, `reqwest-middleware`, `reqwest-retry` and `reessaie` in a `http` module
 #[doc(hidden)]
 pub mod http {
     pub use reqwest::*;
