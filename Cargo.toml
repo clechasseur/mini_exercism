@@ -46,7 +46,7 @@ derive_builder = "0.20.2"
 futures = "0.3.34"
 mockall_double = { version = "0.3.1", optional = true }
 paste = "1.0.15"
-reessaie = "5.0.0"
+reessaie = "6.0.0"
 reqwest = { version = "0.13.5", features = ["json", "query", "stream"] }
 reqwest-middleware = { version = "0.5.2", features = ["json", "query"] }
 reqwest-retry = "0.9.1"
