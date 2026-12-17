@@ -1,6 +1,6 @@
 [package]
 name = "mini_exercism"
-version = "8.1.1"
+version = "9.0.0"
 authors = [ "Charles Lechasseur <shiftingbeard@outlook.com>" ]
 edition = "2024"
 rust-version = "1.88.0"
